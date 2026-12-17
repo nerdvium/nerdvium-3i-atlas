@@ -1,0 +1,793 @@
+{
+ "bpm": 72,
+ "bar": 3.3333333333333335,
+ "chapters": [
+  {
+   "ch": 1,
+   "name": "radar",
+   "start": 0.0,
+   "dur": 103.3333,
+   "bars": 31,
+   "lines": [
+    {
+     "id": "L01",
+     "t0": 4.0,
+     "t1": 14.604,
+     "text": "On 1 July 2025, a telescope in the mountains of Chile photographed a patch of sky it had photographed many times before."
+    },
+    {
+     "id": "L02",
+     "t0": 17.604,
+     "t1": 21.677,
+     "text": "One point of light was in the wrong place."
+    },
+    {
+     "id": "L03",
+     "t0": 22.877,
+     "t1": 26.542,
+     "text": "It wasn't moving like anything that belonged here."
+    },
+    {
+     "id": "L04",
+     "t0": 33.042,
+     "t1": 39.156,
+     "text": "Every clear night, the ATLAS network sweeps the sky, looking for anything that moves."
+    },
+    {
+     "id": "L05",
+     "t0": 41.156,
+     "t1": 46.862,
+     "text": "Most moving dots are asteroids, circling the Sun on paths we can predict."
+    },
+    {
+     "id": "L06",
+     "t0": 50.362,
+     "t1": 57.293,
+     "text": "This one was moving at about 60 kilometres per second. And its path didn't curve back."
+    },
+    {
+     "id": "L07",
+     "t0": 60.793,
+     "t1": 67.315,
+     "text": "Within a day, the answer was clear. It wasn't bound to the Sun at all."
+    },
+    {
+     "id": "L08",
+     "t0": 70.715,
+     "t1": 73.564,
+     "text": "It had come from another star."
+    },
+    {
+     "id": "L09",
+     "t0": 78.064,
+     "t1": 82.954,
+     "text": "They named it 3I/ATLAS. The third interstellar object ever found."
+    },
+    {
+     "id": "L10",
+     "t0": 86.454,
+     "t1": 96.65,
+     "text": "And once astronomers knew where to look, they found it in older images too. Weeks of data, sitting in the archive, before anyone noticed."
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "name": "satellite",
+   "start": 103.3333,
+   "dur": 83.3333,
+   "bars": 25,
+   "lines": [
+    {
+     "id": "L11",
+     "t0": 4.0,
+     "t1": 6.849,
+     "text": "So where exactly was it found?"
+    },
+    {
+     "id": "L12",
+     "t0": 9.349,
+     "t1": 15.055,
+     "text": "Northern Chile. The Río Hurtado valley, in the dry foothills of the Andes."
+    },
+    {
+     "id": "L13",
+     "t0": 19.055,
+     "t1": 25.986,
+     "text": "Dry air, dark skies, and almost no cloud. Some of the best observing conditions on Earth."
+    },
+    {
+     "id": "L14",
+     "t0": 28.986,
+     "t1": 33.876,
+     "text": "Here, a small robotic telescope opens its dome every clear night."
+    },
+    {
+     "id": "L15",
+     "t0": 37.376,
+     "t1": 43.49,
+     "text": "From orbit, the telescope that made this discovery is smaller than a single pixel."
+    },
+    {
+     "id": "L16",
+     "t0": 48.99,
+     "t1": 56.329,
+     "text": "It is one of four ATLAS stations: two in Hawaii, one in Chile, one in South Africa."
+    },
+    {
+     "id": "L17",
+     "t0": 58.329,
+     "t1": 63.219,
+     "text": "Together, they can scan the whole sky roughly once every day."
+    },
+    {
+     "id": "L18",
+     "t0": 67.219,
+     "t1": 75.782,
+     "text": "But ATLAS wasn't built to find visitors from other stars. It was built for something far more down to earth."
+    }
+   ]
+  },
+  {
+   "ch": 3,
+   "name": "lidar",
+   "start": 186.6666,
+   "dur": 93.3333,
+   "bars": 28,
+   "lines": [
+    {
+     "id": "L19",
+     "t0": 3.5,
+     "t1": 7.165,
+     "text": "ATLAS stands for Asteroid Terrestrial-impact Last Alert System."
+    },
+    {
+     "id": "L20",
+     "t0": 9.165,
+     "t1": 14.871,
+     "text": "Its job is to give us warning. Days, or weeks, before something hits."
+    },
+    {
+     "id": "L21",
+     "t0": 18.371,
+     "t1": 24.077,
+     "text": "This is why. Arizona, seen by a laser survey flown from the air."
+    },
+    {
+     "id": "L22",
+     "t0": 29.077,
+     "t1": 36.416,
+     "text": "About 50,000 years ago, a lump of iron, perhaps 30 to 50 metres across, struck here."
+    },
+    {
+     "id": "L23",
+     "t0": 40.416,
+     "t1": 47.755,
+     "text": "It left a hole more than a kilometre wide, and about 170 metres deep."
+    },
+    {
+     "id": "L24",
+     "t0": 51.755,
+     "t1": 55.012,
+     "text": "One object. Smaller than a city block."
+    },
+    {
+     "id": "L25",
+     "t0": 59.512,
+     "t1": 63.585,
+     "text": "So, the obvious question. Was 3I/ATLAS a threat?"
+    },
+    {
+     "id": "L26",
+     "t0": 67.385,
+     "t1": 73.499,
+     "text": "No. It never came closer to Earth than 270 million kilometres."
+    },
+    {
+     "id": "L27",
+     "t0": 77.999,
+     "t1": 84.113,
+     "text": "The system built to watch for danger had found something else entirely. A messenger."
+    }
+   ]
+  },
+  {
+   "ch": 4,
+   "name": "scale",
+   "start": 279.9999,
+   "dur": 136.6667,
+   "bars": 41,
+   "lines": [
+    {
+     "id": "L28",
+     "t0": 4.0,
+     "t1": 9.706,
+     "text": "To see why this visitor is so special, we need to step back."
+    },
+    {
+     "id": "L29",
+     "t0": 12.706,
+     "t1": 22.902,
+     "text": "The planets move on closed loops. Comets from the edge of our solar system fall inward on long ellipses, and one day they return."
+    },
+    {
+     "id": "L30",
+     "t0": 26.902,
+     "t1": 35.873,
+     "text": "3I/ATLAS did neither. Its path is an open curve. It falls in once, swings past the Sun, and leaves forever."
+    },
+    {
+     "id": "L31",
+     "t0": 40.373,
+     "t1": 50.161,
+     "text": "Astronomers measure this with a number called eccentricity. A circle is zero. Anything above one never comes back. This one is about six."
+    },
+    {
+     "id": "L32",
+     "t0": 55.161,
+     "t1": 62.092,
+     "text": "In early October 2025, it passed Mars, about 29 million kilometres from the red planet."
+    },
+    {
+     "id": "L33",
+     "t0": 66.592,
+     "t1": 76.788,
+     "text": "At the end of October it made its closest pass of the Sun, moving at around 246,000 kilometres per hour."
+    },
+    {
+     "id": "L34",
+     "t0": 80.288,
+     "t1": 84.361,
+     "text": "Then past Jupiter in March 2026, and out."
+    },
+    {
+     "id": "L35",
+     "t0": 90.361,
+     "t1": 96.475,
+     "text": "It came from the direction of Sagittarius, towards the crowded heart of our galaxy."
+    },
+    {
+     "id": "L36",
+     "t0": 100.475,
+     "t1": 106.589,
+     "text": "Its motion hints that it may have formed among an older population of stars."
+    },
+    {
+     "id": "L37",
+     "t0": 110.589,
+     "t1": 117.928,
+     "text": "If that's right, it could be more than 7 billion years old. Older than the Sun itself."
+    },
+    {
+     "id": "L38",
+     "t0": 122.928,
+     "t1": 129.042,
+     "text": "It has been drifting between the stars for longer than our world has existed."
+    }
+   ]
+  },
+  {
+   "ch": 5,
+   "name": "archive",
+   "start": 416.6666,
+   "dur": 126.6667,
+   "bars": 38,
+   "lines": [
+    {
+     "id": "L39",
+     "t0": 4.5,
+     "t1": 8.573,
+     "text": "It is not the first visitor. It's the third."
+    },
+    {
+     "id": "L40",
+     "t0": 11.573,
+     "t1": 18.095,
+     "text": "October 2017. ʻOumuamua, found from Hawaii. Already leaving by the time we saw it."
+    },
+    {
+     "id": "L41",
+     "t0": 23.095,
+     "t1": 29.617,
+     "text": "August 2019. Borisov, spotted by an amateur astronomer with a telescope he built himself."
+    },
+    {
+     "id": "L42",
+     "t0": 34.617,
+     "t1": 40.731,
+     "text": "And then, 3I/ATLAS. Within weeks, our most powerful telescopes had turned toward it."
+    },
+    {
+     "id": "L43",
+     "t0": 44.731,
+     "t1": 52.07,
+     "text": "Hubble saw a small, icy nucleus wrapped in dust. Probably no more than a few kilometres across."
+    },
+    {
+     "id": "L44",
+     "t0": 57.07,
+     "t1": 63.592,
+     "text": "Webb found a coma unusually rich in carbon dioxide. Others found water, cyanide, and nickel."
+    },
+    {
+     "id": "L45",
+     "t0": 67.592,
+     "t1": 74.931,
+     "text": "For the first time, we were reading the ingredients of a world that formed around another star."
+    },
+    {
+     "id": "L46",
+     "t0": 80.431,
+     "t1": 88.586,
+     "text": "For more than a century, we photographed comets on glass. Every one of them was born around our Sun."
+    },
+    {
+     "id": "L47",
+     "t0": 91.986,
+     "t1": 95.243,
+     "text": "Now the record holds three that weren't."
+    },
+    {
+     "id": "L48",
+     "t0": 100.243,
+     "t1": 107.174,
+     "text": "3I/ATLAS is leaving now, at the same speed it arrived. It will never come back."
+    },
+    {
+     "id": "L49",
+     "t0": 109.674,
+     "t1": 114.564,
+     "text": "But the next one is already out there, on its way."
+    },
+    {
+     "id": "L50",
+     "t0": 117.564,
+     "t1": 120.413,
+     "text": "And this time, we'll be watching."
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "name": "outro",
+   "start": 543.3333,
+   "dur": 26.6667,
+   "bars": 8,
+   "lines": [
+    {
+     "id": "L51",
+     "t0": 7.0,
+     "t1": 8.624,
+     "text": "This was Nerdvium."
+    },
+    {
+     "id": "L52",
+     "t0": 11.124,
+     "t1": 16.014,
+     "text": "If you enjoyed the journey, like and subscribe. And stay curious."
+    }
+   ]
+  }
+ ],
+ "estimated": [
+  "L01",
+  "L02",
+  "L03",
+  "L04",
+  "L05",
+  "L06",
+  "L07",
+  "L08",
+  "L09",
+  "L10",
+  "L11",
+  "L12",
+  "L13",
+  "L14",
+  "L15",
+  "L16",
+  "L17",
+  "L18",
+  "L19",
+  "L20",
+  "L21",
+  "L22",
+  "L23",
+  "L24",
+  "L25",
+  "L26",
+  "L27",
+  "L28",
+  "L29",
+  "L30",
+  "L31",
+  "L32",
+  "L33",
+  "L34",
+  "L35",
+  "L36",
+  "L37",
+  "L38",
+  "L39",
+  "L40",
+  "L41",
+  "L42",
+  "L43",
+  "L44",
+  "L45",
+  "L46",
+  "L47",
+  "L48",
+  "L49",
+  "L50",
+  "L51",
+  "L52"
+ ],
+ "lines": {
+  "L01": {
+   "ch": 1,
+   "t0": 4.0,
+   "t1": 14.604,
+   "g0": 4.0,
+   "g1": 14.604
+  },
+  "L02": {
+   "ch": 1,
+   "t0": 17.604,
+   "t1": 21.677,
+   "g0": 17.604,
+   "g1": 21.677
+  },
+  "L03": {
+   "ch": 1,
+   "t0": 22.877,
+   "t1": 26.542,
+   "g0": 22.877,
+   "g1": 26.542
+  },
+  "L04": {
+   "ch": 1,
+   "t0": 33.042,
+   "t1": 39.156,
+   "g0": 33.042,
+   "g1": 39.156
+  },
+  "L05": {
+   "ch": 1,
+   "t0": 41.156,
+   "t1": 46.862,
+   "g0": 41.156,
+   "g1": 46.862
+  },
+  "L06": {
+   "ch": 1,
+   "t0": 50.362,
+   "t1": 57.293,
+   "g0": 50.362,
+   "g1": 57.293
+  },
+  "L07": {
+   "ch": 1,
+   "t0": 60.793,
+   "t1": 67.315,
+   "g0": 60.793,
+   "g1": 67.315
+  },
+  "L08": {
+   "ch": 1,
+   "t0": 70.715,
+   "t1": 73.564,
+   "g0": 70.715,
+   "g1": 73.564
+  },
+  "L09": {
+   "ch": 1,
+   "t0": 78.064,
+   "t1": 82.954,
+   "g0": 78.064,
+   "g1": 82.954
+  },
+  "L10": {
+   "ch": 1,
+   "t0": 86.454,
+   "t1": 96.65,
+   "g0": 86.454,
+   "g1": 96.65
+  },
+  "L11": {
+   "ch": 2,
+   "t0": 4.0,
+   "t1": 6.849,
+   "g0": 107.333,
+   "g1": 110.182
+  },
+  "L12": {
+   "ch": 2,
+   "t0": 9.349,
+   "t1": 15.055,
+   "g0": 112.682,
+   "g1": 118.388
+  },
+  "L13": {
+   "ch": 2,
+   "t0": 19.055,
+   "t1": 25.986,
+   "g0": 122.388,
+   "g1": 129.319
+  },
+  "L14": {
+   "ch": 2,
+   "t0": 28.986,
+   "t1": 33.876,
+   "g0": 132.319,
+   "g1": 137.209
+  },
+  "L15": {
+   "ch": 2,
+   "t0": 37.376,
+   "t1": 43.49,
+   "g0": 140.709,
+   "g1": 146.823
+  },
+  "L16": {
+   "ch": 2,
+   "t0": 48.99,
+   "t1": 56.329,
+   "g0": 152.323,
+   "g1": 159.662
+  },
+  "L17": {
+   "ch": 2,
+   "t0": 58.329,
+   "t1": 63.219,
+   "g0": 161.662,
+   "g1": 166.552
+  },
+  "L18": {
+   "ch": 2,
+   "t0": 67.219,
+   "t1": 75.782,
+   "g0": 170.552,
+   "g1": 179.115
+  },
+  "L19": {
+   "ch": 3,
+   "t0": 3.5,
+   "t1": 7.165,
+   "g0": 190.167,
+   "g1": 193.832
+  },
+  "L20": {
+   "ch": 3,
+   "t0": 9.165,
+   "t1": 14.871,
+   "g0": 195.832,
+   "g1": 201.538
+  },
+  "L21": {
+   "ch": 3,
+   "t0": 18.371,
+   "t1": 24.077,
+   "g0": 205.038,
+   "g1": 210.744
+  },
+  "L22": {
+   "ch": 3,
+   "t0": 29.077,
+   "t1": 36.416,
+   "g0": 215.744,
+   "g1": 223.083
+  },
+  "L23": {
+   "ch": 3,
+   "t0": 40.416,
+   "t1": 47.755,
+   "g0": 227.083,
+   "g1": 234.422
+  },
+  "L24": {
+   "ch": 3,
+   "t0": 51.755,
+   "t1": 55.012,
+   "g0": 238.422,
+   "g1": 241.679
+  },
+  "L25": {
+   "ch": 3,
+   "t0": 59.512,
+   "t1": 63.585,
+   "g0": 246.179,
+   "g1": 250.252
+  },
+  "L26": {
+   "ch": 3,
+   "t0": 67.385,
+   "t1": 73.499,
+   "g0": 254.052,
+   "g1": 260.166
+  },
+  "L27": {
+   "ch": 3,
+   "t0": 77.999,
+   "t1": 84.113,
+   "g0": 264.666,
+   "g1": 270.78
+  },
+  "L28": {
+   "ch": 4,
+   "t0": 4.0,
+   "t1": 9.706,
+   "g0": 284.0,
+   "g1": 289.706
+  },
+  "L29": {
+   "ch": 4,
+   "t0": 12.706,
+   "t1": 22.902,
+   "g0": 292.706,
+   "g1": 302.902
+  },
+  "L30": {
+   "ch": 4,
+   "t0": 26.902,
+   "t1": 35.873,
+   "g0": 306.902,
+   "g1": 315.873
+  },
+  "L31": {
+   "ch": 4,
+   "t0": 40.373,
+   "t1": 50.161,
+   "g0": 320.373,
+   "g1": 330.161
+  },
+  "L32": {
+   "ch": 4,
+   "t0": 55.161,
+   "t1": 62.092,
+   "g0": 335.161,
+   "g1": 342.092
+  },
+  "L33": {
+   "ch": 4,
+   "t0": 66.592,
+   "t1": 76.788,
+   "g0": 346.592,
+   "g1": 356.788
+  },
+  "L34": {
+   "ch": 4,
+   "t0": 80.288,
+   "t1": 84.361,
+   "g0": 360.288,
+   "g1": 364.361
+  },
+  "L35": {
+   "ch": 4,
+   "t0": 90.361,
+   "t1": 96.475,
+   "g0": 370.361,
+   "g1": 376.475
+  },
+  "L36": {
+   "ch": 4,
+   "t0": 100.475,
+   "t1": 106.589,
+   "g0": 380.475,
+   "g1": 386.589
+  },
+  "L37": {
+   "ch": 4,
+   "t0": 110.589,
+   "t1": 117.928,
+   "g0": 390.589,
+   "g1": 397.928
+  },
+  "L38": {
+   "ch": 4,
+   "t0": 122.928,
+   "t1": 129.042,
+   "g0": 402.928,
+   "g1": 409.042
+  },
+  "L39": {
+   "ch": 5,
+   "t0": 4.5,
+   "t1": 8.573,
+   "g0": 421.167,
+   "g1": 425.24
+  },
+  "L40": {
+   "ch": 5,
+   "t0": 11.573,
+   "t1": 18.095,
+   "g0": 428.24,
+   "g1": 434.762
+  },
+  "L41": {
+   "ch": 5,
+   "t0": 23.095,
+   "t1": 29.617,
+   "g0": 439.762,
+   "g1": 446.284
+  },
+  "L42": {
+   "ch": 5,
+   "t0": 34.617,
+   "t1": 40.731,
+   "g0": 451.284,
+   "g1": 457.398
+  },
+  "L43": {
+   "ch": 5,
+   "t0": 44.731,
+   "t1": 52.07,
+   "g0": 461.398,
+   "g1": 468.737
+  },
+  "L44": {
+   "ch": 5,
+   "t0": 57.07,
+   "t1": 63.592,
+   "g0": 473.737,
+   "g1": 480.259
+  },
+  "L45": {
+   "ch": 5,
+   "t0": 67.592,
+   "t1": 74.931,
+   "g0": 484.259,
+   "g1": 491.598
+  },
+  "L46": {
+   "ch": 5,
+   "t0": 80.431,
+   "t1": 88.586,
+   "g0": 497.098,
+   "g1": 505.253
+  },
+  "L47": {
+   "ch": 5,
+   "t0": 91.986,
+   "t1": 95.243,
+   "g0": 508.653,
+   "g1": 511.91
+  },
+  "L48": {
+   "ch": 5,
+   "t0": 100.243,
+   "t1": 107.174,
+   "g0": 516.91,
+   "g1": 523.841
+  },
+  "L49": {
+   "ch": 5,
+   "t0": 109.674,
+   "t1": 114.564,
+   "g0": 526.341,
+   "g1": 531.231
+  },
+  "L50": {
+   "ch": 5,
+   "t0": 117.564,
+   "t1": 120.413,
+   "g0": 534.231,
+   "g1": 537.08
+  },
+  "L51": {
+   "ch": 6,
+   "t0": 7.0,
+   "t1": 8.624,
+   "g0": 550.333,
+   "g1": 551.957
+  },
+  "L52": {
+   "ch": 6,
+   "t0": 11.124,
+   "t1": 16.014,
+   "g0": 554.457,
+   "g1": 559.347
+  }
+ },
+ "total": 570.0
+}

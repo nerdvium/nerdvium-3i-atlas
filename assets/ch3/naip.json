@@ -1,0 +1,15 @@
+{
+ "item": "az_m_3511164_se_12_030_20230627_20240119",
+ "bbox": [
+  -111.03643557913608,
+  35.01587833646959,
+  -111.00791333796465,
+  35.03923453385669
+ ],
+ "center": [
+  -111.02217445855037,
+  35.02755643516314
+ ],
+ "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-111.0364356,35.0158783,-111.0079133,35.0392345/2048x2048.jpg?collection=naip&item=az_m_3511164_se_12_030_20230627_20240119&assets=image&asset_bidx=image%7C1,2,3",
+ "licence": "USDA NAIP, public domain"
+}

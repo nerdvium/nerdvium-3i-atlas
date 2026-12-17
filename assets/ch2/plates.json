@@ -1,0 +1,99 @@
+{
+ "world": {
+  "plate": [
+   -180,
+   -90,
+   180,
+   90
+  ],
+  "W": 8192,
+  "H": 4096,
+  "source": "NASA Blue Marble: Next Generation (NASA GIBS), public domain"
+ },
+ "chile": {
+  "plate": [
+   -76,
+   -36,
+   -64,
+   -24
+  ],
+  "W": 3072,
+  "H": 3072,
+  "source": "NASA Blue Marble: Next Generation (NASA GIBS), public domain"
+ },
+ "arizona": {
+  "plate": [
+   -116,
+   30,
+   -106,
+   40
+  ],
+  "W": 2560,
+  "H": 2560,
+  "source": "NASA Blue Marble: Next Generation (NASA GIBS), public domain"
+ },
+ "hurtado": {
+  "plate": [
+   -70.92309999999999,
+   -30.6125,
+   -70.6031,
+   -30.3325
+  ],
+  "W": 1100,
+  "H": 1100,
+  "item": "LC08_L2SP_233081_20240309_02_T1",
+  "date": "2024-03-09",
+  "cloud": 0.02,
+  "source": "USGS Landsat (landsat-8) Collection 2 L2, 2024-03-09, public domain"
+ },
+ "site": {
+  "plate": [
+   -70.7811,
+   -30.488,
+   -70.7451,
+   -30.457
+  ],
+  "W": 1152,
+  "H": 1152,
+  "item": "LC08_L2SP_233081_20240309_02_T1",
+  "date": "2024-03-09",
+  "cloud": 0.02,
+  "source": "USGS Landsat (landsat-8) Collection 2 L2, 2024-03-09, public domain"
+ },
+ "azmid": {
+  "plate": [
+   -111.32217,
+   34.782560000000004,
+   -110.72217,
+   35.27256
+  ],
+  "W": 1920,
+  "H": 1920,
+  "item": "LC08_L2SP_036036_20240913_02_T1",
+  "date": "2024-09-13",
+  "cloud": 0.0,
+  "source": "USGS Landsat (landsat-8) Collection 2 L2, 2024-09-13, public domain"
+ },
+ "_points": {
+  "elsauce": [
+   -70.7631,
+   -30.4725
+  ],
+  "crater": [
+   -111.02217,
+   35.02756
+  ],
+  "haleakala": [
+   -156.2569,
+   20.7075
+  ],
+  "maunaloa": [
+   -155.5763,
+   19.5362
+  ],
+  "sutherland": [
+   20.8107,
+   -32.3794
+  ]
+ }
+}

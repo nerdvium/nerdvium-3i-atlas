@@ -1,0 +1,5 @@
+assets/raw/
+stills/
+out/
+*.pyc
+__pycache__/
